@@ -1,5 +1,0 @@
-* [Inicio](/)
-* [Práctica sistemas operativos](/SO/)
-    * [Mint](/SO/mint.md)
-    * [KDE Linux](/SO/kde.md)
-    * [Windows](/SO/win.md)
