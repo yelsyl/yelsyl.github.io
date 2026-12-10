@@ -3,4 +3,4 @@
 * [Inicio](/)
 * [Memes para Simón](/memesBD/)
 * [SI - Sistemas Informáticos](/SI/)
-* [Práctica sistemas operativos](/so/)
+* [Práctica sistemas operativos](/SO/)

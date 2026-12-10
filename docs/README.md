@@ -2,6 +2,7 @@
 ## Apartados
 - SI
 - Memes para Simón
+- Sistemas operativos
 
 ## Quien soy
 Soy Lisa, estudiante de CFGS de DAM y estoy harta del Visual Studio Code y su apartado de repo.

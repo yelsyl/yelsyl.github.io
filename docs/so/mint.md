@@ -1,4 +1,4 @@
 #Instalación del Linux Mint
-![image](mint1.jpeg)
-![image](mint2.jpeg)
-![image](mint3.jpeg)
+![image](mint1.png)
+![image](mint2.png)
+![image](mint3.png)
