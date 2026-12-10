@@ -1,2 +1,2 @@
-#Instalación de Windows
+# Instalación de Windows
 ## estoy en ello
