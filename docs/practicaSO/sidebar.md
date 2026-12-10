@@ -1,3 +1,5 @@
+<!-- docs/_sidebar.md -->
+
 * [Inicio](/)
 * [Práctica sistemas operativos](/practicaSO/)
     * [Mint](/practicaSO/mint.md)
