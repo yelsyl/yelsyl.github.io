@@ -1,5 +1,5 @@
 * [Inicio](/)
 * [Práctica sistemas operativos](/so/)
-    * [Sistemas tipo debian](/so/debian.md)
+    * [debian](/so/debian.md)
     * [Arch](/so/arch.md)
     * [Windows](/so/win.md)
