@@ -1,1 +1,0 @@
-#Instalación del tipo debian

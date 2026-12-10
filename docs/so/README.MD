@@ -1,4 +1,4 @@
 # Práctica sistemas operativos
-- debian
-- arch
-- windows
+- Linux Mint
+- KDE Linux
+- Windows
