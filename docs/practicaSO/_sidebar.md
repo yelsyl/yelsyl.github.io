@@ -1,6 +1,6 @@
 <!-- docs/_sidebar.md -->
 
-* [Inicio](/)
+* [Inicio](../)
 * [Práctica sistemas operativos](/practicaSO/)
     * [Mint](/practicaSO/mint.md)
     * [KDE Linux](/practicaSO/kde.md)
