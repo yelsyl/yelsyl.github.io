@@ -1,3 +1,5 @@
 # Instalación de Windows
 
-## estoy en ello
+![image](win1.png)
+![image](win2.png)
+![image](win3.png)
