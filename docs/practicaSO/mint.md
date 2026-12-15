@@ -1,4 +1,4 @@
-# Lunix Mint
+# Linux Mint
 Linux Mint es una distribución amigable derivada del Debian. Tiene el propio escritorio que se llama Cinnamon.
 
 ## Instalación del Linux Mint
