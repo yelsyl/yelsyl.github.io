@@ -3,7 +3,6 @@
 - SI
 - Memes para Simón
 - Sistemas operativos
-- Práctica instalación SO
 
 ## Quien soy
 Soy Lisa, estudiante de CFGS de DAM y estoy peleando con el Docsify.
