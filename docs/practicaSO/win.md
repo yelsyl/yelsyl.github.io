@@ -20,6 +20,7 @@ Pasos para instalar un driver:
 ![image](win8.png)
 ![image](win9.png)
 ![image](win10.png)
+También se puede instalar manualmente los drivers en la web oficial del fabricante. Normalmente son de tipo exe.
 ## Winget
 ### Nivel básico
 ![image](win11.png)
