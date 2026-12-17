@@ -10,7 +10,7 @@ Estoy instalando la tiny10
 Para conectar la FTP a la máquina virtual habrá que hacer el modo bridged en el virtualbox y hay que estar en la misma red que la FTP al que se quiere acceder.
 
 ## Controladores
-Para saber qué placa madre tienes dentro de Windows, pulsas Win + R, pones allí msinfo32 y en el resúmen aparecerá el nombre de la placa
+Para saber qué placa madre tienes dentro de Windows, pulsas Win + R, pones allí `msinfo32` y en el resúmen aparecerá el nombre de la placa
 ![image](win4.png)
 ![image](win5.png)
 Para desinstalar un driver, hay que ir a device manager, eligir qué driver quieres eliminar y pulsar a la cruz
